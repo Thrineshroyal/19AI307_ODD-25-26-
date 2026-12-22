@@ -43,8 +43,8 @@ End the program.
  ```
 /*
 Program to implement a conditional statement using Java
-Developed by: Tirupathi Jayadeep
-RegisterNumber: 212223240169
+Developed by: Thrinesh Royal
+RegisterNumber: 212223230226
 */
 ```
 
