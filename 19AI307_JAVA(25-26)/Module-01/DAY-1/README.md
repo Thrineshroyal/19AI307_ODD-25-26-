@@ -55,8 +55,8 @@ Close the Scanner object.
  ```
 /*
 Program to implement variables and Operators using Java
-Developed by: Tirupathi Jayadeep
-RegisterNumber: 212223240169
+Developed by: Thrinesh Royal
+RegisterNumber: 212223230226
 */
 ```
 
