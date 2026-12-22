@@ -32,7 +32,7 @@ Close the scanner.
 /*
 Program to implement a Wrapper Class using Java
 Developed by:Thrinesh Royal
-RegisterNumber: 212223240169
+RegisterNumber: 212223230226
 */
 ```
 
