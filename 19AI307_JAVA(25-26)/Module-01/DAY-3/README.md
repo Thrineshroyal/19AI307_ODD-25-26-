@@ -28,8 +28,8 @@ To write a Java program that reads an integer from the user and displays all the
  ```
 /*
 Program to implement a Looping Statement using Java
-Developed by: 212223240169
-RegisterNumber: 212223240169
+Developed by: 212223230226
+RegisterNumber: 212223230226
 */
 ```
 
