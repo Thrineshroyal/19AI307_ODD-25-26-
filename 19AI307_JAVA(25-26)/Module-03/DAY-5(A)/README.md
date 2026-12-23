@@ -1,72 +1,59 @@
 # Ex.No:3(E) INNER CLASS
 
 ## QUESTION:
-
-Write a Java program to define an enum named GameLevel with three constants: EASY, MEDIUM, and HARD.
+Write a Java program to create an inner class and access it from the outer class.
 
 
 ## AIM:
-
-To write a Java program that defines an enum named GameLevel with constants EASY, MEDIUM, and HARD, and allows the user to select a game level
+To write a Java program that demonstrates the use of an Inner Class and how it can be accessed from the Outer Class
 
 ## ALGORITHM :
-
-Define an enum GameLevel with constants: EASY, MEDIUM, HARD.
-
-Read user input as a string and convert it to uppercase.
-
-Use GameLevel.valueOf() to match the input with an enum constant.
-
-If the value matches, print the selected game level.
-
-If no match is found, catch IllegalArgumentException and show an error message.
-
-Close the scanner in the finally block.
-
-
-
+1.	Start the program.
+2.	Import the necessary package 'java.util'
+3.	Create an outer class.
+4. Inside the outer class, declare and define an inner class.
+5. Create an object of the outer class.
+6. Using the outer class object, create an object of the inner class.
+7. Call a method of the inner class through its object.
+8. Display the output.
+9. Stop the program.
 
 ## PROGRAM:
  ```
 /*
 Program to implement a InnerClass using Java
-Developed by:Thrinesh Royal
-RegisterNumber: 212223230226
+Developed by : Thrinesh Royal 
+RegisterNumber:212223230226
+
 */
 ```
 
 ## SOURCE CODE:
+```
+import java.util.Scanner;
 
-    
-    import java.util.Scanner;
-    
-    enum GameLevel {
-        EASY, MEDIUM, HARD;
-    }
-    
-    public class Game {
-        public static void main(String[] args) {
-            Scanner scanner = new Scanner(System.in);
-            String userInput = scanner.nextLine().toUpperCase();
-    
-            try {
-                GameLevel level = GameLevel.valueOf(userInput);
-                System.out.println("You selected game level: " + level);
-            } catch (IllegalArgumentException e) {
-                System.out.println("Invalid game level entered.");
-            } finally {
-                scanner.close();
-            }
+public class OuterClass 
+{
+    class InnerClass
+    {
+        void displayMessage(String name)
+        {
+            System.out.println("Hello, " + name + "! This message is from the Inner Class.");
         }
     }
 
-
-
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String name = sc.nextLine();
+        OuterClass outer = new OuterClass();          
+        OuterClass.InnerClass inner = outer.new InnerClass(); 
+        inner.displayMessage(name); 
+    }
+}
+```
 ## OUTPUT:
 
-<img width="848" height="312" alt="image" src="https://github.com/user-attachments/assets/e6053d44-f1f9-414a-99ad-7ab3f6172696" />
-
+![java35](https://github.com/ABINAYA-27-76/19AI307_ODD-25-26-/blob/056a3e4c1367cee76213b9fd31b087383b53c8b0/19AI307_JAVA(25-26)/Module-03/DAY-5(A)/java35.png)
 
 ## RESULT:
-Therefore the program successfully reads a game level from the user and maps it to the corresponding enum constant.
-
+Thus, the Java program to implement an Inner Class and access it from the Outer Class was successfully executed.
